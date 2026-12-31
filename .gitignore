@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+output/
+
+.env.*
+!.env.example
+dataset/
+reports/
+.venv/
+venv/
+.streamlit/secrets.toml
+*.pem
+*.key

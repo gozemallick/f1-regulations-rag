@@ -1,0 +1,64 @@
+{
+  "summary": {
+    "hit_rate@5": 0.8333333333333334,
+    "precision@5": 0.5333333333333333,
+    "recall@5": 0.8333333333333334,
+    "mrr@5": 0.7
+  },
+  "rows": [
+    {
+      "id": "A-001",
+      "question": "What general principles govern the application of the FIA Formula 1 Regulations?",
+      "retrieval_mode": "hybrid",
+      "hit_rate@5": 1.0,
+      "precision@5": 0.8,
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "id": "B-001",
+      "question": "When is an F1 car deemed to be in parc ferme before sprint or race sessions?",
+      "retrieval_mode": "hybrid",
+      "hit_rate@5": 0.0,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "mrr@5": 0.0
+    },
+    {
+      "id": "C-001",
+      "question": "What are the technical rules related to minimum mass or weight of the car?",
+      "retrieval_mode": "hybrid",
+      "hit_rate@5": 1.0,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "id": "D-001",
+      "question": "What are the cost cap reporting requirements for Formula 1 teams?",
+      "retrieval_mode": "hybrid",
+      "hit_rate@5": 1.0,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "mrr@5": 0.2
+    },
+    {
+      "id": "E-001",
+      "question": "What financial reporting requirements apply to power unit manufacturers?",
+      "retrieval_mode": "hybrid",
+      "hit_rate@5": 1.0,
+      "precision@5": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    },
+    {
+      "id": "F-001",
+      "question": "What operational restrictions apply to aerodynamic testing?",
+      "retrieval_mode": "hybrid",
+      "hit_rate@5": 1.0,
+      "precision@5": 1.0,
+      "recall@5": 1.0,
+      "mrr@5": 1.0
+    }
+  ]
+}
